@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Hesap Makinesi</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="dark">
+
+        <div class="container">
+
+        <div class="calculator">
+
+            <div class="top-bar">
+                <select id="angelMode">
+                    <option value="RAD">RAD</option>
+                    <option value="DEG">DEG</option>
+                </select>
+                <select id="themeSelect">
+                    <option value="dark">Dark</option>
+                    <option value="neon">Neon</option>
+                    <option value="cyberpunk">Cyberpunk</option>
+                    <option value="ocean">Ocean</option>
+                    <option value="matrix">Matrix</option>
+                    <option value="glass">Glass</option>
+                    <option value="amoled">Amoled</option>
+                </select>
+                </div>
+
+                <div class="display-wrapper">
+                    <input type="text" id="display" placeholder="0">
+                </div>
+
+                <div class="memory">
+                    <button onclick="memoryAdd()">M+</button>
+                     <button onclick="memorySub()">M-</button>
+                      <button onclick="memoryRecall()">MR</button>
+                       <button onclick="memoryClear()">MC</button>
+                </div>
+
+                <div class="action-buttons">
+                    <button onclick="clearAll()">AC</button>
+                    <button onclick="clearLast()">DEL</button>
+                </div>
+
+                <div class="buttons" id="buttons"></div>
+
+                <div class="graph-section">
+                    <h3>Fonksiyon Grafiği</h3>
+                    <input type="text" id="graInput" placeholder="Örn= x^2 + 3*x - 2">
+                    <button onclick="drawGraph()">Grafik Çiz</button>
+                    <canvas id="graphCanvas" height="250"></canvas>
+                    <p class="graph-info">
+                        Fonksiyon değişkeni: x <br>
+                        Örnekler: x^2 , sin(x), x^3 - 2*x
+                    </p>
+                </div>
+        </div>
+        <div class="history">
+            <h3>Geçmiş</h3>
+            <ul id="historyList"></ul>
+        </div>
+
+        </div>
+             <script src="script.js"></script>
+    </body>
+</html>
